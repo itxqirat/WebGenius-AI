@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import JSZip from 'jszip';
 import './App.css';
 
-const API_URL = 'https://webgenius-ai.noconfig.online';
+const API_URL = 'http://localhost:8000';
 
 function createHtmlDocument(html, css = '', javascript = '') {
   const source = html || '<h1>Your website is ready!</h1>';
