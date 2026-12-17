@@ -4,13 +4,13 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "scripts": {
-    "dev": "vite --host 0.0.0.0",
-    "build": "vite build",
-    "start": "vite --host 0.0.0.0",
-    "lint": "eslint .",
-    "preview": "vite preview"
-  },
+"scripts": {
+  "dev": "vite --host 0.0.0.0",
+  "build": "vite build",
+  "start": "vite --host 0.0.0.0",
+  "lint": "eslint .",
+  "preview": "vite preview"
+},
   "dependencies": {
     "jszip": "^3.10.2",
     "react": "^19.3.1",
